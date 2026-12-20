@@ -1,0 +1,13 @@
+@CampusLostFoundAPI_HostAddress = http://localhost:5240
+
+### 1. Default health check (WeatherForecast)
+GET {{CampusLostFoundAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### 2. Get all unclaimed found items (Public)
+GET {{CampusLostFoundAPI_HostAddress}}/api/public/found-items
+Accept: application/json
+
+### 3. Test an Admin endpoint without a token (should return 401 Unauthorized)
+GET {{CampusLostFoundAPI_HostAddress}}/api/admin/claims
+Accept: application/json
